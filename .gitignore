@@ -5,3 +5,7 @@ build-*/
 
 # Local test reports (scripts/e2e_test.sh --report)
 e2e-report*.md
+
+# Staged install for the target board (scripts/build_release.sh)
+rootfs/
+usb-net.tar.gz
