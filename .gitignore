@@ -1,0 +1,7 @@
+build/
+build-*/
+*.o
+*.a
+
+# Local test reports (scripts/e2e_test.sh --report)
+e2e-report*.md
